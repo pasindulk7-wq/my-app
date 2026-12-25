@@ -1,0 +1,46 @@
+[
+  {
+    "id": "flat-white",
+    "name": "The Flat White",
+    "category": "Espresso",
+    "price": "4.50",
+    "description": "A double shot and silky steamed milk. A little classic, a lot lovely.",
+    "notes": "Chocolate · honey · oat",
+    "badge": "A MORROW FAVORITE",
+    "image": "https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "A creamy flat white topped with delicate latte art"
+  },
+  {
+    "id": "honey-oat",
+    "name": "Honey Oat Latte",
+    "category": "Espresso",
+    "price": "5.25",
+    "description": "Our house espresso, oat milk, and just a little wildflower honey.",
+    "notes": "Wildflower honey · cinnamon",
+    "badge": "A LITTLE SWEET",
+    "image": "https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "A freshly made coffee with warm, creamy milk"
+  },
+  {
+    "id": "morning-pour",
+    "name": "Slow Morning Pour",
+    "category": "Filter",
+    "price": "4.00",
+    "description": "A bright, patient pour-over from our rotating single-origin beans.",
+    "notes": "Orange · jasmine · caramel",
+    "badge": "",
+    "image": "https://images.unsplash.com/photo-1497515114629-f71d768fd07c?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "A pour-over coffee being brewed by hand"
+  },
+  {
+    "id": "cloud-cold-brew",
+    "name": "Cloud Nine Cold Brew",
+    "category": "Cold",
+    "price": "5.00",
+    "description": "Steeped for 18 hours, poured over ice, finished with a soft cream cap.",
+    "notes": "Dark chocolate · vanilla",
+    "badge": "SLOW STEEPED",
+    "image": "https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=900&q=80",
+    "imageAlt": "A chilled coffee served over ice"
+  }
+]
