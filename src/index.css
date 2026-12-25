@@ -388,3 +388,82 @@ h1, h2, h3, p { margin-top: 0; }
   .product-info { padding: 11px; }
   .product-title-row h3 { font-size: 15px; }
 }
+
+:root {
+  color: #3f2b20;
+  background: #f2e3d1;
+  --paper: #f6ecdf;
+  --ink: #3f2b20;
+  --green: #704a32;
+  --green-dark: #3b271d;
+  --muted: #786454;
+  --line: #dfcbb5;
+  --orange: #b96f45;
+}
+
+body {
+  background: linear-gradient(135deg, #f0dfc9, #f7eee2 54%, #ead5bc);
+  background-attachment: fixed;
+}
+
+.values-strip { background: #e8d5bd; color: #705945; }
+.menu-section { background: #ead8c2; }
+.category-tab:hover { background: #e2ceb5; }
+.product-image-wrap { background: #e5d1b8; }
+.product-card { background: #f8efe4; }
+.story-section { background: #e7d4bd; }
+.story-image-wrap img { box-shadow: 18px 18px 0 #d8c0a4; }
+.visit-section { background: #493022; }
+.site-footer { background: #f1e4d4; }
+.image-stamp { background: #ead7bf; }
+.button-light { background: #f6ecdf; }
+
+@media (max-width: 650px) {
+  .story-image-wrap img { box-shadow: 11px 11px 0 #d8c0a4; }
+}
+
+body::before,
+body::after {
+  position: fixed;
+  z-index: 1000;
+  inset: -360px 0 0;
+  content: "";
+  pointer-events: none;
+  background-repeat: repeat;
+}
+
+body::before {
+  opacity: .58;
+  background-image:
+    radial-gradient(2px 2px at 24px 42px, rgba(255, 255, 255, .9) 98%, transparent),
+    radial-gradient(3px 3px at 107px 186px, rgba(255, 255, 255, .72) 98%, transparent),
+    radial-gradient(2px 2px at 191px 92px, rgba(255, 255, 255, .82) 98%, transparent),
+    radial-gradient(2px 2px at 266px 278px, rgba(255, 255, 255, .7) 98%, transparent),
+    radial-gradient(3px 3px at 65px 305px, rgba(255, 255, 255, .78) 98%, transparent);
+  background-size: 300px 360px;
+  animation: snowfall 17s linear infinite;
+}
+
+body::after {
+  opacity: .38;
+  background-image:
+    radial-gradient(2px 2px at 52px 112px, rgba(255, 250, 241, .85) 98%, transparent),
+    radial-gradient(3px 3px at 168px 327px, rgba(255, 250, 241, .72) 98%, transparent),
+    radial-gradient(2px 2px at 282px 208px, rgba(255, 250, 241, .8) 98%, transparent),
+    radial-gradient(2px 2px at 348px 54px, rgba(255, 250, 241, .75) 98%, transparent);
+  background-size: 410px 470px;
+  animation: snowfall-drift 25s linear infinite;
+}
+
+@keyframes snowfall {
+  to { background-position: 24px 360px; }
+}
+
+@keyframes snowfall-drift {
+  to { background-position: -38px 470px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  body::before,
+  body::after { animation: none; }
+}
