@@ -1,19 +1,26 @@
+// React's useState hook lets this component remember and update the bag count.
 import { useState } from "react";
+// These imports load the page sections used below.
 import Header from "./Header.jsx";
 import Footer from "./Footer.jsx";
 import Food from "./Food.jsx";
 
 function App() {
+  // bagCount stores the current number; setBagCount changes it.
   const [bagCount, setBagCount] = useState(0);
 
   return (
+    // A fragment groups multiple elements without adding an extra DOM element.
     <>
+      {/* A small top announcement with a link to the visit section. */}
       <div className="announcement">
         <span>Good coffee, good company.</span>
         <a href="#visit">Come say hello <span aria-hidden="true">↗</span></a>
       </div>
+      {/* Header receives bagCount so it can display the current total. */}
       <Header bagCount={bagCount} />
       <main>
+        {/* Hero section: introduction, call-to-action links, and coffee image. */}
         <section className="hero" id="home">
           <div className="hero-copy">
             <p className="eyebrow"><span className="eyebrow-line" /> Your neighborhood coffee ritual</p>
@@ -50,6 +57,7 @@ function App() {
           <a className="scroll-cue" href="#menu"><span>Scroll to sip</span><span aria-hidden="true">↓</span></a>
         </section>
 
+        {/* Values strip uses decorative stars between short value statements. */}
         <section className="values-strip" aria-label="Our values">
           <span>ETHICALLY SOURCED</span><i aria-hidden="true">✳</i>
           <span>ROASTED WITH CARE</span><i aria-hidden="true">✳</i>
@@ -57,8 +65,10 @@ function App() {
           <span>GOOD PEOPLE ONLY</span>
         </section>
 
+        {/* Food handles menu filtering; onAdd increments the bag count in App. */}
         <Food onAdd={() => setBagCount((count) => count + 1)} />
 
+        {/* Story section explains the coffee shop's background. */}
         <section className="story-section" id="story">
           <div className="story-image-wrap">
             <img
@@ -81,6 +91,7 @@ function App() {
           </div>
         </section>
 
+        {/* Visit section provides location, opening hours, and a map link. */}
         <section className="visit-section" id="visit">
           <div className="visit-copy">
             <p className="eyebrow"><span className="eyebrow-line" /> Your table is waiting</p>
@@ -97,6 +108,7 @@ function App() {
           </div>
         </section>
       </main>
+      {/* Footer has its own newsletter state and current-year calculation. */}
       <Footer />
     </>
   );

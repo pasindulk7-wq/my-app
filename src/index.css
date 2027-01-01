@@ -1,438 +1,817 @@
 @import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap");
 
+/* CSS rule for :root. */
 :root {
+  /* font-family: Sets the font family. Value: "DM Sans", sans-serif. */
   font-family: "DM Sans", sans-serif;
+  /* color: Sets text color. Value: #28372e. */
   color: #28372e;
+  /* background: Sets the background. Value: #fbf9f4. */
   background: #fbf9f4;
+  /* font-synthesis: Controls synthesized font styles. Value: none. */
   font-synthesis: none;
+  /* text-rendering: Controls text rendering quality. Value: optimizeLegibility. */
   text-rendering: optimizeLegibility;
+  /* -webkit-font-smoothing: Improves WebKit font rendering. Value: antialiased. */
   -webkit-font-smoothing: antialiased;
+  /* -moz-osx-font-smoothing: Improves macOS Firefox rendering. Value: grayscale. */
   -moz-osx-font-smoothing: grayscale;
+  /* font-optical-sizing: Allows variable fonts to adjust optical size. Value: auto. */
   font-optical-sizing: auto;
+  /* font-weight: Sets text weight. Value: 400. */
   font-weight: 400;
+  /* --paper: Sets this CSS property. Value: #fbf9f4. */
   --paper: #fbf9f4;
+  /* --ink: Sets this CSS property. Value: #28372e. */
   --ink: #28372e;
+  /* --green: Sets this CSS property. Value: #304a3b. */
   --green: #304a3b;
+  /* --green-dark: Sets this CSS property. Value: #23372b. */
   --green-dark: #23372b;
+  /* --muted: Sets this CSS property. Value: #777a6e. */
   --muted: #777a6e;
+  /* --line: Sets this CSS property. Value: #e7e3d9. */
   --line: #e7e3d9;
+  /* --orange: Sets this CSS property. Value: #c77b53. */
   --orange: #c77b53;
+  /* --serif: Sets this CSS property. Value: "Playfair Display", Georgia, serif. */
   --serif: "Playfair Display", Georgia, serif;
 }
 
+/* One-line CSS rule; declarations appear on this same line. */
 * { box-sizing: border-box; }
+/* One-line CSS rule; declarations appear on this same line. */
 html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+/* One-line CSS rule; declarations appear on this same line. */
 body { min-width: 320px; margin: 0; }
+/* One-line CSS rule; declarations appear on this same line. */
 body, button, input { font-family: "DM Sans", sans-serif; }
+/* One-line CSS rule; declarations appear on this same line. */
 button, a { -webkit-tap-highlight-color: transparent; }
+/* One-line CSS rule; declarations appear on this same line. */
 a { color: inherit; text-decoration: none; }
+/* One-line CSS rule; declarations appear on this same line. */
 button { color: inherit; }
+/* One-line CSS rule; declarations appear on this same line. */
 img { display: block; max-width: 100%; }
+/* One-line CSS rule; declarations appear on this same line. */
 ::selection { background: #d4ddce; color: var(--green-dark); }
+/* One-line CSS rule; declarations appear on this same line. */
 :focus-visible { outline: 2px solid #a6663e; outline-offset: 4px; }
 
+/* CSS rule for .announcement. */
 .announcement {
+  /* min-height: Sets minimum height. Value: 34px. */
   min-height: 34px;
+  /* padding: Sets inner spacing. Value: 7px 5.6%. */
   padding: 7px 5.6%;
+  /* display: Chooses layout mode. Value: flex. */
   display: flex;
+  /* justify-content: Aligns children on the main axis. Value: center. */
   justify-content: center;
+  /* align-items: Aligns children on the cross axis. Value: center. */
   align-items: center;
+  /* gap: Sets spacing between flex/grid children. Value: 16px. */
   gap: 16px;
+  /* background: Sets the background. Value: var(--green-dark). */
   background: var(--green-dark);
+  /* color: Sets text color. Value: #f8f5ed. */
   color: #f8f5ed;
+  /* font-size: Sets text size. Value: 10px. */
   font-size: 10px;
+  /* letter-spacing: Sets spacing between letters. Value: .06em. */
   letter-spacing: .06em;
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .announcement a { color: #d9c6a7; }
+/* One-line CSS rule; declarations appear on this same line. */
 .announcement a span { margin-left: 3px; }
 
+/* CSS rule for .site-header. */
 .site-header {
+  /* height: Sets height. Value: 82px. */
   height: 82px;
+  /* padding: Sets inner spacing. Value: 0 5.6%. */
   padding: 0 5.6%;
+  /* display: Chooses layout mode. Value: flex. */
   display: flex;
+  /* align-items: Aligns children on the cross axis. Value: center. */
   align-items: center;
+  /* justify-content: Aligns children on the main axis. Value: space-between. */
   justify-content: space-between;
+  /* border-bottom: Sets bottom border. Value: 1px solid rgba(40, 55, 46, .1). */
   border-bottom: 1px solid rgba(40, 55, 46, .1);
+  /* background: Sets the background. Value: var(--paper). */
   background: var(--paper);
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .wordmark { display: inline-flex; align-items: center; gap: 10px; color: var(--green-dark); font-family: var(--serif); font-size: 25px; font-weight: 600; line-height: .9; }
+/* One-line CSS rule; declarations appear on this same line. */
 .wordmark-icon { width: 35px; height: 35px; display: grid; place-items: center; border: 1px solid #a6aa91; border-radius: 50%; font-size: 22px; font-style: italic; }
+/* One-line CSS rule; declarations appear on this same line. */
 .wordmark-period { color: var(--orange); }
+/* One-line CSS rule; declarations appear on this same line. */
 .wordmark small { display: block; margin-top: 6px; font-family: "DM Sans", sans-serif; font-size: 7px; font-weight: 600; letter-spacing: .19em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .main-nav { display: flex; gap: clamp(25px, 4.1vw, 62px); align-items: center; padding-left: 40px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .main-nav a, .bag-link { font-size: 12px; font-weight: 500; }
+/* One-line CSS rule; declarations appear on this same line. */
 .main-nav a { transition: color .2s ease; }
+/* One-line CSS rule; declarations appear on this same line. */
 .main-nav a:hover, .text-link:hover { color: var(--orange); }
+/* One-line CSS rule; declarations appear on this same line. */
 .bag-link { display: inline-flex; align-items: center; gap: 10px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .bag-count { min-width: 25px; height: 25px; display: grid; place-items: center; border-radius: 50%; background: #e9e9df; font-size: 11px; }
 
+/* CSS rule for .hero. */
 .hero {
+  /* min-height: Sets minimum height. Value: 605px. */
   min-height: 605px;
+  /* max-width: Sets maximum width. Value: 1600px. */
   max-width: 1600px;
+  /* margin: Sets outer spacing. Value: 0 auto. */
   margin: 0 auto;
+  /* padding: Sets inner spacing. Value: 76px 8.2% 72px 10.2%. */
   padding: 76px 8.2% 72px 10.2%;
+  /* display: Chooses layout mode. Value: grid. */
   display: grid;
+  /* grid-template-columns: Defines grid column sizes. Value: 1fr .9fr. */
   grid-template-columns: 1fr .9fr;
+  /* align-items: Aligns children on the cross axis. Value: center. */
   align-items: center;
+  /* gap: Sets spacing between flex/grid children. Value: 7%. */
   gap: 7%;
+  /* position: Chooses positioning behavior. Value: relative. */
   position: relative;
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-copy { padding-bottom: 8px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 23px; color: #777b6e; font-size: 10px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+/* One-line CSS rule; declarations appear on this same line. */
 .eyebrow-line { width: 24px; height: 1px; display: inline-block; background: var(--orange); }
+/* One-line CSS rule; declarations appear on this same line. */
 h1, h2, h3, p { margin-top: 0; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero h1, .section-heading h2, .story-copy h2, .visit-copy h2 { margin: 0; font-family: var(--serif); font-weight: 500; letter-spacing: -.045em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero h1 { color: var(--green-dark); font-size: clamp(53px, 6.2vw, 84px); line-height: 1.04; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero h1 em, h2 em { color: var(--orange); font-weight: 500; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-description { max-width: 380px; margin: 22px 0 27px; color: #76776e; font-size: 13px; line-height: 1.9; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-actions { display: flex; align-items: center; gap: 25px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button { min-height: 48px; display: inline-flex; align-items: center; justify-content: center; gap: 22px; padding: 0 21px; font-size: 11px; font-weight: 600; transition: transform .2s ease, background .2s ease; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button:hover { transform: translateY(-2px); }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-dark { background: var(--green); color: #fff; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-dark:hover { background: var(--green-dark); }
+/* One-line CSS rule; declarations appear on this same line. */
 .text-link { display: inline-flex; align-items: center; gap: 9px; color: var(--green); font-size: 11px; font-weight: 600; transition: color .2s ease; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-note { display: flex; align-items: center; gap: 13px; margin-top: 53px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .avatar-stack { display: flex; padding-left: 2px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .avatar-stack span { width: 28px; height: 28px; display: grid; place-items: center; margin-left: -3px; border: 2px solid var(--paper); border-radius: 50%; background: #d7b698; color: #fff; font-family: var(--serif); font-size: 11px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .avatar-stack span:nth-child(2) { background: #87917c; }
+/* One-line CSS rule; declarations appear on this same line. */
 .avatar-stack span:nth-child(3) { background: #b47556; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-note p { margin: 0; color: #85847a; font-size: 9px; line-height: 1.7; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-note strong { color: var(--ink); font-size: 10px; font-weight: 600; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-visual { height: 440px; position: relative; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-image { width: 100%; height: 100%; object-fit: cover; object-position: 51% center; border-radius: 48% 48% 2px 2px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-visual::after { content: ""; position: absolute; inset: 0; border-radius: 48% 48% 2px 2px; background: linear-gradient(180deg, transparent 55%, rgba(24, 32, 24, .26)); pointer-events: none; }
+/* One-line CSS rule; declarations appear on this same line. */
 .image-stamp { width: 101px; height: 101px; display: flex; flex-direction: column; justify-content: center; align-items: center; position: absolute; z-index: 1; top: 39px; right: -31px; border-radius: 50%; background: #ece8db; color: var(--green); transform: rotate(9deg); font-size: 7px; font-weight: 700; letter-spacing: .12em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .stamp-star { margin: 3px 0; color: var(--orange); font-size: 27px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-caption { display: flex; align-items: center; gap: 8px; position: absolute; z-index: 1; right: 18px; bottom: 18px; color: #fff; font-size: 10px; letter-spacing: .04em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .caption-dot { width: 6px; height: 6px; border-radius: 50%; background: #e6b387; }
+/* One-line CSS rule; declarations appear on this same line. */
 .scroll-cue { display: flex; align-items: center; gap: 12px; position: absolute; bottom: 36px; left: 4.2%; color: #8b897f; font-size: 9px; letter-spacing: .08em; writing-mode: vertical-rl; }
+/* One-line CSS rule; declarations appear on this same line. */
 .scroll-cue span:last-child { color: var(--orange); font-size: 15px; }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .values-strip { min-height: 74px; display: flex; align-items: center; justify-content: center; gap: clamp(18px, 4.3vw, 68px); padding: 15px 5%; background: #f0eee5; color: #687263; font-size: 9px; font-weight: 600; letter-spacing: .13em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .values-strip i { color: #c17e59; font-size: 13px; font-style: normal; }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-section { max-width: 1320px; margin: 0 auto; padding: 110px 7.5% 105px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 25px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .section-heading .eyebrow { margin-bottom: 15px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .section-heading h2, .story-copy h2, .visit-copy h2 { color: var(--green-dark); font-size: clamp(42px, 5vw, 62px); line-height: 1.08; }
+/* One-line CSS rule; declarations appear on this same line. */
 .section-intro { margin: 0 0 5px; color: #7d7e73; font-size: 12px; line-height: 1.8; }
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin: 39px 0 19px; padding-bottom: 13px; border-bottom: 1px solid var(--line); }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tabs { display: flex; gap: 8px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab { padding: 8px 15px; border: 1px solid transparent; border-radius: 30px; background: transparent; color: #77796f; cursor: pointer; font-size: 10px; transition: background .2s ease, color .2s ease; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab:hover { background: #f0eee5; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab.active { background: var(--green); color: #fff; }
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-count { color: #98958a; font-size: 10px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-card { min-width: 0; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-image-wrap { height: 232px; position: relative; overflow: hidden; background: #e9e5da; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-image-wrap img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s cubic-bezier(.2,.75,.25,1); }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-card:hover .product-image-wrap img { transform: scale(1.05); }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-badge { position: absolute; top: 12px; left: 12px; padding: 7px 9px; background: rgba(251, 249, 244, .94); color: var(--green); font-size: 7px; font-weight: 700; letter-spacing: .1em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-category { position: absolute; right: 11px; bottom: 11px; padding: 6px 9px; border-radius: 20px; background: rgba(35, 55, 43, .85); color: #fff; font-size: 8px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-info { padding: 15px 0 0; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-title-row { display: flex; align-items: baseline; justify-content: space-between; gap: 7px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-title-row h3 { margin: 0; color: var(--green-dark); font-family: var(--serif); font-size: 18px; font-weight: 500; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-price { color: var(--green); font-size: 11px; font-weight: 600; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-info > p { min-height: 42px; margin: 8px 0 12px; color: #828176; font-size: 10px; line-height: 1.7; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-bottom { min-height: 37px; display: flex; align-items: center; justify-content: space-between; gap: 5px; border-top: 1px solid var(--line); }
+/* One-line CSS rule; declarations appear on this same line. */
 .tasting-notes { overflow: hidden; color: #969286; font-size: 8px; text-overflow: ellipsis; white-space: nowrap; }
+/* One-line CSS rule; declarations appear on this same line. */
 .add-button { display: flex; align-items: center; gap: 8px; padding: 6px 0 6px 6px; border: 0; background: transparent; color: var(--green); cursor: pointer; font-size: 9px; font-weight: 600; }
+/* One-line CSS rule; declarations appear on this same line. */
 .add-button span:last-child { width: 22px; height: 22px; display: grid; place-items: center; border: 1px solid #d6d8ca; border-radius: 50%; font-size: 14px; transition: background .2s ease, color .2s ease; }
+/* One-line CSS rule; declarations appear on this same line. */
 .add-button:hover span:last-child { background: var(--green); color: #fff; }
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-footnote { display: flex; justify-content: center; align-items: center; gap: 8px; margin-top: 36px; color: #88877c; font-size: 10px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-footnote span { color: var(--orange); font-size: 14px; }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .story-section { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: 10%; padding: 92px 12%; background: #f0eee5; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-wrap { height: 400px; position: relative; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-wrap img { width: 100%; height: 100%; object-fit: cover; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-label { position: absolute; right: -18px; bottom: 21px; padding: 12px 15px; background: var(--paper); color: var(--green); font-family: var(--serif); font-size: 12px; font-style: italic; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-copy .eyebrow { margin-bottom: 18px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-copy h2 { font-size: clamp(40px, 4.3vw, 57px); }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-copy > p:not(.eyebrow) { max-width: 430px; margin: 21px 0 22px; color: #77796f; font-size: 12px; line-height: 2; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-signoff { display: flex; align-items: center; gap: 13px; margin-top: 33px; color: #89877d; font-family: var(--serif); font-size: 11px; line-height: 1.6; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-signoff strong { color: var(--green); font-weight: 600; }
+/* One-line CSS rule; declarations appear on this same line. */
 .signoff-mark { width: 38px; height: 38px; display: grid; place-items: center; border: 1px solid #c9c9b9; border-radius: 50%; color: var(--green); font-size: 21px; font-style: italic; }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-section { min-height: 360px; display: grid; grid-template-columns: 1.1fr 1fr; gap: 8%; align-items: center; padding: 76px 12%; background: var(--green); color: #f8f5ed; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-copy .eyebrow { color: #c4c9b9; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-copy h2 { color: #fff; font-size: clamp(42px, 5vw, 59px); }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-copy h2 em { color: #e3ad84; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-copy > p:not(.eyebrow) { margin: 16px 0 20px; color: #d1d4c7; font-size: 11px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-light { min-height: 43px; background: #f5f1e8; color: var(--green-dark); }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-light:hover { background: white; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-details { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; align-items: start; padding-left: 12%; border-left: 1px solid rgba(255, 255, 255, .2); }
+/* One-line CSS rule; declarations appear on this same line. */
 .detail-label { color: #c2c9b8; font-size: 8px; font-weight: 600; letter-spacing: .14em; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-details p { margin: 11px 0 0; color: #f4f2e8; font-size: 11px; line-height: 1.8; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-coffee-mark { align-self: end; margin-top: 7px; color: rgba(250, 247, 238, .2); font-family: var(--serif); font-size: 58px; font-style: italic; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-coffee-mark span { color: #e3ad84; }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .site-footer { padding: 60px 8% 20px; background: #f8f6ef; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-main { display: grid; grid-template-columns: 1fr 1.2fr .5fr; gap: 8%; padding-bottom: 47px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-wordmark { font-size: 23px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-brand > p { max-width: 190px; margin: 17px 0 0; color: #838277; font-family: var(--serif); font-size: 13px; font-style: italic; line-height: 1.7; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter label { display: block; margin: 0 0 8px; color: var(--green-dark); font-family: var(--serif); font-size: 21px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter > p { margin: 0 0 15px; color: #858378; font-size: 10px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter form { display: flex; border-bottom: 1px solid #c9c8bc; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter input { min-width: 0; flex: 1; padding: 11px 2px; border: 0; outline: 0; background: transparent; color: var(--ink); font-size: 10px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter input::placeholder { color: #a09e93; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter button { padding: 8px 0 8px 10px; border: 0; background: transparent; color: var(--green); cursor: pointer; font-size: 9px; font-weight: 600; white-space: nowrap; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter button:disabled { color: #77796f; cursor: default; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter-status { display: block; min-height: 15px; margin-top: 6px; color: var(--green); font-size: 9px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-social { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-social .detail-label { margin-bottom: 4px; color: #858378; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-social a { color: var(--green); font-size: 10px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-bottom { min-height: 42px; display: flex; align-items: end; justify-content: space-between; gap: 14px; border-top: 1px solid var(--line); color: #99968a; font-size: 8px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-bottom > span:nth-child(2) span { color: var(--orange); }
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-bottom a { color: var(--green); }
 
 @media (min-width: 1500px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero { padding-right: 10%; padding-left: 11%; }
 }
 @media (max-width: 950px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero { min-height: 550px; padding: 60px 8% 65px; gap: 5%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero-visual { height: 370px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero h1 { font-size: clamp(49px, 7vw, 68px); }
+  /* One-line CSS rule; declarations appear on this same line. */
   .scroll-cue { left: 2.5%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 34px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap { height: clamp(200px, 32vw, 320px); }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-section { gap: 7%; padding: 75px 8%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-image-wrap { height: 350px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .visit-section { padding: 70px 8%; }
 }
 @media (max-width: 650px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .announcement { min-height: 32px; font-size: 9px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .site-header { height: 70px; padding: 0 5%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .wordmark { gap: 8px; font-size: 22px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .wordmark-icon { width: 31px; height: 31px; font-size: 20px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .main-nav { gap: 13px; padding-left: 0; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .main-nav a { font-size: 9px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .bag-label { display: none; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .bag-link { gap: 0; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero { min-height: auto; grid-template-columns: 1fr; gap: 38px; padding: 58px 8% 76px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero-copy { padding: 0; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero h1 { font-size: clamp(55px, 13vw, 75px); }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero-description { max-width: 340px; font-size: 12px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero-note { margin-top: 30px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero-visual { width: 87%; height: min(112vw, 420px); margin: 0 auto; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .image-stamp { width: 83px; height: 83px; right: -24px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .image-stamp { font-size: 6px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .stamp-star { font-size: 22px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .scroll-cue { display: none; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .values-strip { min-height: 60px; flex-wrap: wrap; gap: 9px 15px; font-size: 7px; letter-spacing: .08em; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .values-strip i { font-size: 10px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .menu-section { padding: 75px 6% 72px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .section-heading { align-items: flex-start; flex-direction: column; gap: 12px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .section-heading h2, .story-copy h2, .visit-copy h2 { font-size: 48px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .section-intro { font-size: 11px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .menu-toolbar { align-items: flex-start; flex-direction: column; gap: 9px; margin-top: 28px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .category-tabs { gap: 2px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .category-tab { padding: 8px 12px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-grid { gap: 27px 13px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap { height: clamp(155px, 48vw, 260px); }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-badge { top: 8px; left: 7px; padding: 6px; font-size: 6px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-category { right: 7px; bottom: 7px; font-size: 7px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-title-row h3 { font-size: 16px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-price { font-size: 10px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-info > p { min-height: 57px; font-size: 9px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .tasting-notes { font-size: 7px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .add-button { gap: 4px; font-size: 8px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .add-button span:last-child { width: 19px; height: 19px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-section { grid-template-columns: 1fr; gap: 43px; padding: 62px 8%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-image-wrap { width: 91%; height: min(78vw, 350px); }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-image-label { right: -21px; bottom: 14px; font-size: 11px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-copy > p:not(.eyebrow) { font-size: 11px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .visit-section { grid-template-columns: 1fr; gap: 38px; padding: 62px 8%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .visit-details { padding: 25px 0 0; border-top: 1px solid rgba(255, 255, 255, .2); border-left: 0; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .visit-coffee-mark { font-size: 48px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .site-footer { padding: 48px 7% 20px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .footer-main { grid-template-columns: 1fr 1fr; gap: 32px 20px; padding-bottom: 34px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .footer-brand { grid-column: 1 / -1; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .footer-brand > p { max-width: 230px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .newsletter label { font-size: 18px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .newsletter > p { line-height: 1.6; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .newsletter form { flex-direction: column; align-items: flex-start; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .newsletter input { width: 100%; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .newsletter button { padding-left: 0; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .footer-bottom { align-items: flex-start; flex-wrap: wrap; padding-top: 13px; font-size: 7px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .footer-bottom > span:nth-child(2) { display: none; }
 }
 @media (max-width: 375px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .main-nav { gap: 9px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .main-nav a { font-size: 8px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .wordmark { font-size: 20px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .wordmark-icon { width: 28px; height: 28px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-grid { grid-template-columns: 1fr; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap { height: 70vw; max-height: 330px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-info > p { min-height: unset; }
 }
 @media (prefers-reduced-motion: reduce) {
+  /* One-line CSS rule; declarations appear on this same line. */
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
 }
 
 /* A warmer, more tactile second layer for the coffee-shop details. */
+/* CSS rule for .hero. */
 .hero {
+  /* isolation: Creates a stacking context. Value: isolate. */
   isolation: isolate;
+  /* overflow: Controls overflow. Value: hidden. */
   overflow: hidden;
 }
+/* CSS rule for .hero::before. */
 .hero::before {
+  /* width: Sets width. Value: min(44vw, 560px). */
   width: min(44vw, 560px);
+  /* height: Sets height. Value: min(44vw, 560px). */
   height: min(44vw, 560px);
+  /* position: Chooses positioning behavior. Value: absolute. */
   position: absolute;
+  /* z-index: Controls stacking order. Value: -1. */
   z-index: -1;
+  /* top: Sets top offset. Value: 7%. */
   top: 7%;
+  /* right: Sets right offset. Value: 8%. */
   right: 8%;
+  /* border-radius: Rounds corners. Value: 50%. */
   border-radius: 50%;
+  /* background: Sets the background. Value: radial-gradient(circle at 38% 36%, #f5e4d4 0, #f5e4d4 36%, rgba(245, 228, 212, 0) 72%). */
   background: radial-gradient(circle at 38% 36%, #f5e4d4 0, #f5e4d4 36%, rgba(245, 228, 212, 0) 72%);
+  /* content: Defines generated pseudo-element content. Value: "". */
   content: "";
+  /* pointer-events: Controls pointer interaction. Value: none. */
   pointer-events: none;
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-image { box-shadow: 0 24px 65px rgba(48, 55, 42, .12); }
 
+/* CSS rule for .menu-section. */
 .menu-section {
+  /* max-width: Sets maximum width. Value: none. */
   max-width: none;
+  /* position: Chooses positioning behavior. Value: relative. */
   position: relative;
+  /* overflow: Controls overflow. Value: hidden. */
   overflow: hidden;
+  /* padding-right: Sets right inner spacing. Value: max(7.5%, calc((100vw - 1120px) / 2)). */
   padding-right: max(7.5%, calc((100vw - 1120px) / 2));
+  /* padding-left: Sets left inner spacing. Value: max(7.5%, calc((100vw - 1120px) / 2)). */
   padding-left: max(7.5%, calc((100vw - 1120px) / 2));
+  /* background: Sets the background. Value: #f1eee5. */
   background: #f1eee5;
 }
+/* CSS rule for .menu-section::before. */
 .menu-section::before {
+  /* width: Sets width. Value: 370px. */
   width: 370px;
+  /* height: Sets height. Value: 370px. */
   height: 370px;
+  /* position: Chooses positioning behavior. Value: absolute. */
   position: absolute;
+  /* top: Sets top offset. Value: -245px. */
   top: -245px;
+  /* right: Sets right offset. Value: -70px. */
   right: -70px;
+  /* border: Sets border width, style, and color. Value: 1px solid rgba(199, 123, 83, .18). */
   border: 1px solid rgba(199, 123, 83, .18);
+  /* border-radius: Rounds corners. Value: 50%. */
   border-radius: 50%;
+  /* box-shadow: Adds a shadow. Value: 0 0 0 28px rgba(199, 123, 83, .035), 0 0 0 58px rgba(199, 123, 83, .025). */
   box-shadow: 0 0 0 28px rgba(199, 123, 83, .035), 0 0 0 58px rgba(199, 123, 83, .025);
+  /* content: Defines generated pseudo-element content. Value: "". */
   content: "";
+  /* pointer-events: Controls pointer interaction. Value: none. */
   pointer-events: none;
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .section-heading, .menu-toolbar, .product-grid, .menu-footnote { position: relative; z-index: 1; }
+/* CSS rule for .section-heading::after. */
 .section-heading::after {
+  /* width: Sets width. Value: 66px. */
   width: 66px;
+  /* height: Sets height. Value: 66px. */
   height: 66px;
+  /* display: Chooses layout mode. Value: grid. */
   display: grid;
+  /* place-items: Sets align-items and justify-items. Value: center. */
   place-items: center;
+  /* position: Chooses positioning behavior. Value: absolute. */
   position: absolute;
+  /* top: Sets top offset. Value: 4px. */
   top: 4px;
+  /* right: Sets right offset. Value: 48%. */
   right: 48%;
+  /* border: Sets border width, style, and color. Value: 1px solid rgba(199, 123, 83, .48). */
   border: 1px solid rgba(199, 123, 83, .48);
+  /* border-radius: Rounds corners. Value: 50%. */
   border-radius: 50%;
+  /* color: Sets text color. Value: var(--orange). */
   color: var(--orange);
+  /* content: Defines generated pseudo-element content. Value: "✳". */
   content: "✳";
+  /* font-size: Sets text size. Value: 26px. */
   font-size: 26px;
+  /* transform: Moves, rotates, or scales. Value: rotate(-12deg). */
   transform: rotate(-12deg);
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-grid { gap: 22px; }
+/* CSS rule for .product-card. */
 .product-card {
+  /* overflow: Controls overflow. Value: hidden. */
   overflow: hidden;
+  /* background: Sets the background. Value: #fbf9f4. */
   background: #fbf9f4;
+  /* box-shadow: Adds a shadow. Value: 0 10px 30px rgba(45, 52, 39, .055). */
   box-shadow: 0 10px 30px rgba(45, 52, 39, .055);
+  /* transition: Animates property changes. Value: transform .28s ease, box-shadow .28s ease. */
   transition: transform .28s ease, box-shadow .28s ease;
 }
+/* CSS rule for .product-card:hover. */
 .product-card:hover {
+  /* transform: Moves, rotates, or scales. Value: translateY(-5px). */
   transform: translateY(-5px);
+  /* box-shadow: Adds a shadow. Value: 0 18px 34px rgba(45, 52, 39, .12). */
   box-shadow: 0 18px 34px rgba(45, 52, 39, .12);
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-image-wrap { height: 246px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-image-wrap img { transition: transform .65s cubic-bezier(.2, .75, .25, 1); }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-badge { box-shadow: 0 2px 12px rgba(35, 55, 43, .1); }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-info { padding: 16px 16px 11px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-info > p { min-height: 46px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-bottom { margin-top: 3px; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab.active { box-shadow: 0 5px 15px rgba(48, 74, 59, .17); }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-wrap img { box-shadow: 18px 18px 0 #dfd9c9; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-section { position: relative; overflow: hidden; }
+/* CSS rule for .visit-section::after. */
 .visit-section::after {
+  /* width: Sets width. Value: 360px. */
   width: 360px;
+  /* height: Sets height. Value: 360px. */
   height: 360px;
+  /* position: Chooses positioning behavior. Value: absolute. */
   position: absolute;
+  /* right: Sets right offset. Value: -140px. */
   right: -140px;
+  /* bottom: Sets bottom offset. Value: -230px. */
   bottom: -230px;
+  /* border: Sets border width, style, and color. Value: 1px solid rgba(227, 173, 132, .35). */
   border: 1px solid rgba(227, 173, 132, .35);
+  /* border-radius: Rounds corners. Value: 50%. */
   border-radius: 50%;
+  /* box-shadow: Adds a shadow. Value: 0 0 0 32px rgba(227, 173, 132, .055), 0 0 0 68px rgba(227, 173, 132, .035). */
   box-shadow: 0 0 0 32px rgba(227, 173, 132, .055), 0 0 0 68px rgba(227, 173, 132, .035);
+  /* content: Defines generated pseudo-element content. Value: "". */
   content: "";
+  /* pointer-events: Controls pointer interaction. Value: none. */
   pointer-events: none;
 }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-copy, .visit-details { position: relative; z-index: 1; }
 
 @media (max-width: 950px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-grid { gap: 20px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap { height: clamp(210px, 32vw, 320px); }
+  /* One-line CSS rule; declarations appear on this same line. */
   .section-heading::after { right: 43%; }
 }
 @media (max-width: 650px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .hero::before { width: 88vw; height: 88vw; top: 39%; right: -17%; }
+  /* CSS rule for .menu-section. */
   .menu-section {
+    /* padding: Sets inner spacing. Value: 74px 6% 70px. */
     padding: 74px 6% 70px;
   }
+  /* One-line CSS rule; declarations appear on this same line. */
   .menu-section::before { width: 250px; height: 250px; top: -165px; right: -95px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .section-heading::after { width: 47px; height: 47px; top: -4px; right: 0; font-size: 20px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-grid { grid-template-columns: 1fr; gap: 16px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-card { display: grid; grid-template-columns: .86fr 1.14fr; min-height: 185px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap { height: 100%; min-height: 185px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap img { position: absolute; inset: 0; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-info { display: flex; flex-direction: column; justify-content: center; min-width: 0; padding: 14px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-title-row { align-items: flex-start; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-title-row h3 { font-size: 17px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-info > p { min-height: 0; margin: 9px 0; font-size: 9px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-bottom { margin-top: auto; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-image-wrap img { box-shadow: 11px 11px 0 #dfd9c9; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .visit-section::after { width: 230px; height: 230px; right: -130px; bottom: -150px; }
 }
 @media (max-width: 375px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-card { grid-template-columns: .8fr 1.2fr; min-height: 175px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-image-wrap { min-height: 175px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-info { padding: 11px; }
+  /* One-line CSS rule; declarations appear on this same line. */
   .product-title-row h3 { font-size: 15px; }
 }
 
+/* CSS rule for :root. */
 :root {
+  /* color: Sets text color. Value: #3f2b20. */
   color: #3f2b20;
+  /* background: Sets the background. Value: #f2e3d1. */
   background: #f2e3d1;
+  /* --paper: Sets this CSS property. Value: #f6ecdf. */
   --paper: #f6ecdf;
+  /* --ink: Sets this CSS property. Value: #3f2b20. */
   --ink: #3f2b20;
+  /* --green: Sets this CSS property. Value: #704a32. */
   --green: #704a32;
+  /* --green-dark: Sets this CSS property. Value: #3b271d. */
   --green-dark: #3b271d;
+  /* --muted: Sets this CSS property. Value: #786454. */
   --muted: #786454;
+  /* --line: Sets this CSS property. Value: #dfcbb5. */
   --line: #dfcbb5;
+  /* --orange: Sets this CSS property. Value: #b96f45. */
   --orange: #b96f45;
 }
 
+/* CSS rule for body. */
 body {
+  /* background: Sets the background. Value: linear-gradient(135deg, #f0dfc9, #f7eee2 54%, #ead5bc). */
   background: linear-gradient(135deg, #f0dfc9, #f7eee2 54%, #ead5bc);
+  /* background-attachment: Controls background scrolling. Value: fixed. */
   background-attachment: fixed;
 }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .values-strip { background: #e8d5bd; color: #705945; }
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-section { background: #ead8c2; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab:hover { background: #e2ceb5; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-image-wrap { background: #e5d1b8; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-card { background: #f8efe4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-section { background: #e7d4bd; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-wrap img { box-shadow: 18px 18px 0 #d8c0a4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-section { background: #493022; }
+/* One-line CSS rule; declarations appear on this same line. */
 .site-footer { background: #f1e4d4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .image-stamp { background: #ead7bf; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-light { background: #f6ecdf; }
 
 @media (max-width: 650px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-image-wrap img { box-shadow: 11px 11px 0 #d8c0a4; }
 }
 
 body::before,
+/* CSS rule for body::after. */
 body::after {
+  /* position: Chooses positioning behavior. Value: fixed. */
   position: fixed;
+  /* z-index: Controls stacking order. Value: 1000. */
   z-index: 1000;
+  /* inset: Sets all four position offsets. Value: -360px 0 0. */
   inset: -360px 0 0;
+  /* content: Defines generated pseudo-element content. Value: "". */
   content: "";
+  /* pointer-events: Controls pointer interaction. Value: none. */
   pointer-events: none;
+  /* background-repeat: Controls background repetition. Value: repeat. */
   background-repeat: repeat;
 }
 
+/* CSS rule for body::before. */
 body::before {
+  /* opacity: Sets transparency. Value: .58. */
   opacity: .58;
   background-image:
     radial-gradient(2px 2px at 24px 42px, rgba(255, 255, 255, .9) 98%, transparent),
@@ -440,107 +819,175 @@ body::before {
     radial-gradient(2px 2px at 191px 92px, rgba(255, 255, 255, .82) 98%, transparent),
     radial-gradient(2px 2px at 266px 278px, rgba(255, 255, 255, .7) 98%, transparent),
     radial-gradient(3px 3px at 65px 305px, rgba(255, 255, 255, .78) 98%, transparent);
+  /* background-size: Sets background image size. Value: 300px 360px. */
   background-size: 300px 360px;
+  /* animation: Runs a keyframe animation. Value: snowfall 17s linear infinite. */
   animation: snowfall 17s linear infinite;
 }
 
+/* CSS rule for body::after. */
 body::after {
+  /* opacity: Sets transparency. Value: .38. */
   opacity: .38;
   background-image:
     radial-gradient(2px 2px at 52px 112px, rgba(255, 250, 241, .85) 98%, transparent),
     radial-gradient(3px 3px at 168px 327px, rgba(255, 250, 241, .72) 98%, transparent),
     radial-gradient(2px 2px at 282px 208px, rgba(255, 250, 241, .8) 98%, transparent),
     radial-gradient(2px 2px at 348px 54px, rgba(255, 250, 241, .75) 98%, transparent);
+  /* background-size: Sets background image size. Value: 410px 470px. */
   background-size: 410px 470px;
+  /* animation: Runs a keyframe animation. Value: snowfall-drift 25s linear infinite. */
   animation: snowfall-drift 25s linear infinite;
 }
 
 @keyframes snowfall {
+  /* One-line CSS rule; declarations appear on this same line. */
   to { background-position: 24px 360px; }
 }
 
 @keyframes snowfall-drift {
+  /* One-line CSS rule; declarations appear on this same line. */
   to { background-position: -38px 470px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   body::before,
+  /* One-line CSS rule; declarations appear on this same line. */
   body::after { animation: none; }
 }
 
+/* CSS rule for :root. */
 :root {
+  /* color: Sets text color. Value: #f2e5d4. */
   color: #f2e5d4;
+  /* background: Sets the background. Value: #2c1d14. */
   background: #2c1d14;
+  /* --paper: Sets this CSS property. Value: #302016. */
   --paper: #302016;
+  /* --ink: Sets this CSS property. Value: #f2e5d4. */
   --ink: #f2e5d4;
+  /* --green: Sets this CSS property. Value: #c29367. */
   --green: #c29367;
+  /* --green-dark: Sets this CSS property. Value: #f2e5d4. */
   --green-dark: #f2e5d4;
+  /* --muted: Sets this CSS property. Value: #d0b99f. */
   --muted: #d0b99f;
+  /* --line: Sets this CSS property. Value: #654a35. */
   --line: #654a35;
+  /* --orange: Sets this CSS property. Value: #dda078. */
   --orange: #dda078;
 }
 
+/* CSS rule for body. */
 body {
+  /* background: Sets the background. Value: linear-gradient(135deg, #241810, #382519 52%, #2a1b12). */
   background: linear-gradient(135deg, #241810, #382519 52%, #2a1b12);
+  /* background-attachment: Controls background scrolling. Value: fixed. */
   background-attachment: fixed;
 }
 
+/* One-line CSS rule; declarations appear on this same line. */
 .announcement { background: #1e140f; color: #f2e5d4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .announcement a { color: #e4b78d; }
+/* One-line CSS rule; declarations appear on this same line. */
 .site-header { border-color: rgba(235, 216, 192, .14); }
+/* One-line CSS rule; declarations appear on this same line. */
 .bag-count { background: #513b2b; color: #f2e5d4; }
+/* CSS rule for .hero::before. */
 .hero::before {
+  /* background: Sets the background. Value: radial-gradient(circle at 38% 36%, rgba(178, 119, 69, .24), rgba(178, 119, 69, 0) 72%). */
   background: radial-gradient(circle at 38% 36%, rgba(178, 119, 69, .24), rgba(178, 119, 69, 0) 72%);
 }
 .eyebrow,
 .hero-description,
 .hero-note p,
 .section-intro,
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-count { color: #c9b49d; }
+/* One-line CSS rule; declarations appear on this same line. */
 .hero-note strong { color: #f2e5d4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-dark { background: #956a45; color: #fff8ee; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-dark:hover { background: #aa7c54; color: #fff8ee; }
+/* One-line CSS rule; declarations appear on this same line. */
 .avatar-stack span { border-color: #2c1d14; }
+/* One-line CSS rule; declarations appear on this same line. */
 .avatar-stack span:nth-child(2) { background: #80634a; }
+/* One-line CSS rule; declarations appear on this same line. */
 .values-strip { background: #513725; color: #ead9c4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .menu-section { background: #352319; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab { color: #dbc8b1; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab:hover { background: #4c3525; }
+/* One-line CSS rule; declarations appear on this same line. */
 .category-tab.active { background: #b98255; color: #241810; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-image-wrap { background: #483121; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-card { background: #493425; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-category { background: rgba(35, 22, 15, .9); }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-info > p { color: #d1beaa; }
+/* One-line CSS rule; declarations appear on this same line. */
 .tasting-notes { color: #c1aa91; }
+/* One-line CSS rule; declarations appear on this same line. */
 .add-button { color: #e4bb94; }
+/* One-line CSS rule; declarations appear on this same line. */
 .add-button span:last-child { border-color: #80674f; }
+/* One-line CSS rule; declarations appear on this same line. */
 .add-button:hover span:last-child { background: #b98255; color: #241810; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-section { background: #422d1e; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-wrap img { box-shadow: 18px 18px 0 #67472f; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-label { background: #f0e2cf; color: #442d1e; }
 .story-copy > p:not(.eyebrow),
+/* One-line CSS rule; declarations appear on this same line. */
 .story-signoff { color: #d2bfaa; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-signoff strong { color: #f2e5d4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .signoff-mark { border-color: #80674f; color: #e4bb94; }
+/* One-line CSS rule; declarations appear on this same line. */
 .visit-section { background: #21160f; }
+/* One-line CSS rule; declarations appear on this same line. */
 .button-light { background: #ead8c2; color: #352319; }
+/* One-line CSS rule; declarations appear on this same line. */
 .site-footer { background: #2b1c13; }
 .footer-brand > p,
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter > p { color: #c9b49d; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter label { color: #f2e5d4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter form { border-color: #71543b; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter input { color: #f2e5d4; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter input::placeholder { color: #b39b82; }
 .newsletter button,
 .footer-social a,
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-bottom a { color: #e4b78d; }
 .footer-social .detail-label,
+/* One-line CSS rule; declarations appear on this same line. */
 .footer-bottom { color: #c9b49d; border-color: #654a35; }
+/* One-line CSS rule; declarations appear on this same line. */
 .newsletter-status { color: #e4b78d; }
+/* One-line CSS rule; declarations appear on this same line. */
 .image-stamp { background: #ead8c2; }
+/* One-line CSS rule; declarations appear on this same line. */
 .product-badge { background: rgba(245, 234, 220, .96); color: #50341f; }
+/* One-line CSS rule; declarations appear on this same line. */
 .story-image-wrap img { box-shadow: 18px 18px 0 #67472f; }
 
 @media (max-width: 650px) {
+  /* One-line CSS rule; declarations appear on this same line. */
   .story-image-wrap img { box-shadow: 11px 11px 0 #67472f; }
 }
